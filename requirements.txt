@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scikit-image>=0.22
+tqdm>=4.66
+torch>=2.2
+jupyter>=1.0

@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.mplcache/
+.pycache/
+data/raw/*.npz
+data/processed/*.npz
+results/*.pt
+results/*.npz
